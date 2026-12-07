@@ -27,6 +27,24 @@ Needs `kubectl` pointed at the cluster and bash 4 or newer (the script uses asso
 
 Written and run in early 2025, when Docker announced that unauthenticated pulls would drop to 10 per hour per IPv4 address (from the 100 per 6 hours set in November 2020) starting 1 April 2025. Clusters that pulled everything from Docker Hub had weeks to find and move those images, and this script was the inventory. Docker then postponed the change and kept the 2020 limits, but the need to know what still pulls from Docker Hub did not go away. The script was published here on 26 April 2025, after it had done that job.
 
+## Support this project
+
+**Disclosure.** The hosting links below are affiliate links: if you sign up through them, the maintainer earns a
+commission at no extra cost to you.
+
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20% off your first plan.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 of starter credit.
+
+See all affiliate offers and ways to support GeiserX on [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+
+[CashPilot](https://github.com/GeiserX/CashPilot) is a self-hosted dashboard that runs passive-income apps on hardware
+you already have. What it earns depends on your country, ISP and hardware. Its sign-up links are referral links that
+also support these projects.
+
+A star on GitHub helps other people find the project. You can also back the work on
+[GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or
+[Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+
 ## License
 
 [GPL-3.0-or-later](LICENSE)
